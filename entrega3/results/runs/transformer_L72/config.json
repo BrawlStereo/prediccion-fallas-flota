@@ -1,0 +1,27 @@
+{
+ "name": "transformer_L72",
+ "arch": "transformer",
+ "L": 72,
+ "seed": 14,
+ "hp": {
+  "d_model": 64,
+  "heads": 4,
+  "layers": 2,
+  "ff": 128,
+  "dropout": 0.1
+ },
+ "train": {
+  "lr": 0.0005,
+  "weight_decay": 0.0001,
+  "lam": 1.0,
+  "batch": 512,
+  "max_epochs": 12,
+  "patience": 3
+ },
+ "n_params": 72982,
+ "best_epoch": 6,
+ "epochs": 9,
+ "val_pr_auc": 0.9987687566823653,
+ "seconds": 409.2914321422577,
+ "device": "cuda"
+}

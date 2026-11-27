@@ -1,0 +1,25 @@
+{
+ "name": "cnnlstm_s14",
+ "arch": "cnnlstm",
+ "L": 24,
+ "seed": 14,
+ "hp": {
+  "hidden": 32,
+  "dropout": 0.002936892775529165,
+  "filters": 64
+ },
+ "train": {
+  "lr": 0.0005603888672602156,
+  "weight_decay": 0.0010225291281781464,
+  "lam": 1.2221463073852514,
+  "batch": 512,
+  "max_epochs": 12,
+  "patience": 3
+ },
+ "n_params": 38742,
+ "best_epoch": 6,
+ "epochs": 9,
+ "val_pr_auc": 0.9932258845196955,
+ "seconds": 78.3247721195221,
+ "device": "cuda"
+}
