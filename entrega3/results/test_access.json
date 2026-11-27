@@ -1,0 +1,15 @@
+{
+ "evaluado": "2026-11-27T12:28:40",
+ "decisions_sha256": "5ec04d2c1c8706843416969d02ec0ea9104b70f896641d65a1605efc3424ef5e",
+ "periodo_horas": [
+  "2015-11-01 00:00:00",
+  "2015-12-30 23:00:00"
+ ],
+ "fallas_en_periodo": 121,
+ "factor_anual": 5.9876965140123035,
+ "semanas": 8.708333333333334,
+ "componente_correcto_en_intervenciones_acertadas": {
+  "val": 0.9910714285714286,
+  "test": 1.0
+ }
+}

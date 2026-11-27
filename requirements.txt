@@ -1,0 +1,15 @@
+numpy>=1.26,<2.2
+pandas>=2.1,<2.3
+scipy>=1.11
+scikit-learn>=1.4
+lightgbm>=4.0  # en macOS requiere: brew install libomp
+torch>=2.2     # con GPU NVIDIA: pip install torch --index-url https://download.pytorch.org/whl/cu124
+optuna>=3.6
+matplotlib>=3.8
+seaborn>=0.13
+pyarrow>=14
+reportlab>=4.0
+pillow>=10
+jupyter
+nbconvert
+ipykernel

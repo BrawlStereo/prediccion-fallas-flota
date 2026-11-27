@@ -1,0 +1,7 @@
+* text=auto eol=lf
+*.pdf binary
+*.png binary
+*.pt binary
+*.parquet binary
+# Guardado byte a byte: su SHA-256 está registrado en test_access.json
+entrega3/results/decisions.json -text

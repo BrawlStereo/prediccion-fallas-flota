@@ -1,0 +1,12 @@
+                                      política  costo anual  fallas evitadas  falsas alarmas  ahorro %
+0                        Operar hasta la falla   10867669.2                0             0.0       0.0
+1            Calendario (C_cal = 3 000 (base))    8370799.7               68             NaN      23.0
+2                     Calendario (C_cal = 600)    2690870.8              121             NaN      75.2
+3              Alertas del modelo: Transformer    2220237.9              121            13.0      79.6
+4    (referencia) Alertas: Regresión logística    2956724.5              113            58.0      72.8
+5               (referencia) Alertas: LightGBM    2184311.7              121             3.0      79.9
+6               (referencia) Alertas: CNN-LSTM    2198682.2              121             7.0      79.8
+7  (referencia) Alertas: Ensamble CNN-LSTM (5)    2331609.0              120            24.0      78.5
+8                    (cota) Predictor perfecto    2173533.8              121             0.0      80.0
+
+prueba evaluada con decisions.json sha256 5ec04d2c1c870684…
