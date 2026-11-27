@@ -32,6 +32,8 @@ python entrega3/reporte/build_report.py
   - las mismas decisiones para cada escenario de sensibilidad.
 - **`test`** se niega a correr sin `decisions.json`.
 
+Al reproducir, si las decisiones recalculadas en `val` son idénticas a las congeladas, `decisions.json` no se reescribe (su SHA-256 sigue coincidiendo con el registrado). `test` conserva la fecha de la evaluación original y anota `ultima_reproduccion`. Los CSV se escriben con LF y el PDF es determinista: después de `python reproduce.py`, `git status` solo debe mostrar `test_access.json`.
+
 Los pesos de los 7 modelos (`results/runs/*/model.pt`, < 1 MB en total) están versionados, así que `val` y `test` se reproducen sin reentrenar. Las predicciones intermedias van en `data/interim/preds/` (no versionadas).
 
 ## Resultados en prueba (nov–dic 2015, 121 fallas)
