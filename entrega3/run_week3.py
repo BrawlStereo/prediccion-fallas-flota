@@ -65,8 +65,22 @@ ONEWAY = {"fail": (7_500.0, 30_000.0), "tp": (1_500.0, 6_000.0), "fa": (300.0, 1
 DL_MODELS = ("CNN-LSTM", "Ensamble CNN-LSTM (5)", "Transformer")
 
 
+# CSV con finales de línea LF también en Windows (pandas usa os.linesep por defecto)
+_to_csv = pd.DataFrame.to_csv
+pd.DataFrame.to_csv = lambda self, *a, **kw: _to_csv(self, *a, **{"lineterminator": "\n", **kw})
+
+
 def jdump(obj, path):
     Path(path).write_text(json.dumps(obj, indent=1, ensure_ascii=False, default=float), encoding="utf-8")
+
+
+def same_content(path, obj, ignore=("creado",)):
+    """True si el JSON en `path` tiene el mismo contenido que `obj`, salvo las llaves de `ignore`."""
+    if not Path(path).exists():
+        return False
+    old = json.loads(Path(path).read_text(encoding="utf-8"))
+    new = json.loads(json.dumps(obj, ensure_ascii=False, default=float))
+    return {k: v for k, v in old.items() if k not in ignore} == {k: v for k, v in new.items() if k not in ignore}
 
 
 def sha256(path):
@@ -307,7 +321,11 @@ def stage_val():
         "calendario_T_dias": calendar, "sensibilidad": sens, "sensibilidad_1via": oneway,
         "umbral_lead_P080": {name: float(val_metrics.loc[name, "umbral P≥0.80"]) for name in cols},
     }
-    jdump(decisions, DECISIONS)
+    if same_content(DECISIONS, decisions):
+        # reproducción: mismas decisiones que las congeladas; se conserva el archivo original (y su SHA-256)
+        print("\nlas decisiones recalculadas son idénticas a las congeladas; decisions.json no se modifica")
+    else:
+        jdump(decisions, DECISIONS)
     print(f"\ndecisiones congeladas en {DECISIONS.relative_to(ROOT)}  sha256 {sha256(DECISIONS)[:16]}…")
 
 
@@ -492,10 +510,18 @@ def stage_test():
                       "costo anual calendario": cal, "ahorro anual modelo": rtf_c - r["costo anual"], "umbral": e["umbral"], "k": e["k"]})
     pd.DataFrame(orows).to_csv(RES / "sensitivity_oneway_test.csv", index=False)
 
-    jdump({"evaluado": datetime.now().isoformat(timespec="seconds"), "decisions_sha256": digest,
+    access_path = RES / "test_access.json"
+    now = datetime.now().isoformat(timespec="seconds")
+    first = json.loads(access_path.read_text(encoding="utf-8")) if access_path.exists() else {}
+    if first.get("decisions_sha256") == digest:
+        # mismas decisiones ya evaluadas: se conserva la fecha de la evaluación original y se anota la reproducción
+        evaluated, reproduced = first["evaluado"], now
+    else:
+        evaluated, reproduced = now, None
+    jdump({"evaluado": evaluated, "ultima_reproduccion": reproduced, "decisions_sha256": digest,
            "periodo_horas": [str(t_lo), str(t_hi)], "fallas_en_periodo": n_fail, "factor_anual": af,
            "semanas": weeks, "componente_correcto_en_intervenciones_acertadas": comp_acc},
-          RES / "test_access.json")
+          access_path)
     print(f"\nprueba evaluada con decisions.json sha256 {digest[:16]}…")
 
 

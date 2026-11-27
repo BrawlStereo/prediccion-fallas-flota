@@ -13,6 +13,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 
 import numpy as np
 import pandas as pd
+from reportlab import rl_config
 from reportlab.lib.units import cm
 from reportlab.platypus import PageBreak, SimpleDocTemplate, Spacer
 
@@ -459,6 +460,7 @@ story.append(table(lrows, "Tabla A3. Tiempo de anticipación por componente en p
 
 
 def build():
+    rl_config.invariant = 1  # PDF idéntico byte a byte al regenerarlo (sin fecha de creación ni ID aleatorio)
     doc = SimpleDocTemplate(str(OUT), pagesize=(21.59 * cm, 27.94 * cm), leftMargin=MARGIN, rightMargin=MARGIN,
                             topMargin=1.6 * cm, bottomMargin=1.6 * cm, title="Entrega 3 — Predicción de fallas",
                             author="Baltazar Servin, Diana Delgado, Braulio Antero")
