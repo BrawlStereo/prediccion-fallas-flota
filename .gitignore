@@ -3,7 +3,4 @@ __pycache__/
 *.pyc
 .ipynb_checkpoints/
 .DS_Store
-data/interim/
-entrega2/results/runs/*/val_preds.parquet
-entrega2/results/runs/*/model.pt
-# Entrega 3: los pesos (entrega3/results/runs/*/model.pt) SÍ se versionan; las predicciones van en data/interim/preds/
+*.zip

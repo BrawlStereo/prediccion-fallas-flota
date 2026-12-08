@@ -1,0 +1,100 @@
+{
+ "creado": "2026-12-07T19:17:16",
+ "nota": "Generado solo con train y val. La etapa test lo lee y no lo modifica.",
+ "horizonte": 7,
+ "modelo_elegido": "Regresión logística",
+ "hiperparametros": {
+  "Regresión logística": {
+   "C": 0.1
+  },
+  "Random Forest": {
+   "leaf": 100
+  },
+  "LightGBM": {
+   "leaves": 15,
+   "child": 500,
+   "n_estimators": 89
+  }
+ },
+ "umbrales_f1": {
+  "Regresión logística": 0.7798249826220848,
+  "Random Forest": 0.7402592858958609,
+  "LightGBM": 0.6784998760370631,
+  "Heurística (tickets 30 días)": 2.004
+ },
+ "horizontes": {
+  "1": {
+   "params": {
+    "C": 0.1
+   },
+   "PR-AUC val": 0.1145995487152613,
+   "tasa base val": 0.01575150608188481
+  },
+  "3": {
+   "params": {
+    "C": 0.1
+   },
+   "PR-AUC val": 0.2514475488147798,
+   "tasa base val": 0.042335011513093705
+  },
+  "7": {
+   "params": {
+    "C": 0.1
+   },
+   "PR-AUC val": 0.4189885976519525,
+   "tasa base val": 0.08602052774073625
+  },
+  "14": {
+   "params": {
+    "C": 0.1
+   },
+   "PR-AUC val": 0.565989544219571,
+   "tasa base val": 0.1435017661755837
+  },
+  "30": {
+   "params": {
+    "C": 0.1
+   },
+   "PR-AUC val": 0.6707040111647333,
+   "tasa base val": 0.22932521562658548
+  }
+ },
+ "regresion": {
+  "modelo_elegido": "Mediana por tipo de equipo",
+  "mediana_train": 8.0,
+  "mediana_por_tipo": {
+   "Andom": 60.0,
+   "Blender": 13.5,
+   "Cargador": 53.5,
+   "Controlador": 60.0,
+   "Feeder": 60.0,
+   "Fixture": 60.0,
+   "IMM": 5.0,
+   "Otro": 32.0,
+   "Robot": 17.0,
+   "Secador": 27.0,
+   "Security Cage": 60.0,
+   "Slider": 60.0,
+   "Termoregulador": 60.0
+  },
+  "params": {
+   "LightGBM": {
+    "n_estimators": 206
+   }
+  },
+  "majors": [
+   "CLAMPING SYSTEM",
+   "ENGINEERING",
+   "FIXTURE",
+   "INJECTION SYSTEM",
+   "IT",
+   "LINEAR ROBOT",
+   "MECHANICAL",
+   "OPERATIONS",
+   "OTRO",
+   "SIN CODIGO",
+   "SOFTWARE"
+  ],
+  "tope_dias": 60
+ }
+}

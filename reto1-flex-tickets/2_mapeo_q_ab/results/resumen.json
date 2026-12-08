@@ -1,0 +1,44 @@
+{
+ "tickets_etiquetados": 5222,
+ "tickets_sin_etiqueta": 3377,
+ "etiquetas_antes": 519,
+ "etiquetas_despues": 337,
+ "etiquetas_un_ticket": 111,
+ "en_catalogo": 0.9712753734201456,
+ "train": 4199,
+ "test": 1023,
+ "etiquetas_train": 337,
+ "etiquetas_test": 182,
+ "mejores_parametros": {
+  "clf__C": 0.3,
+  "clf__class_weight": null
+ },
+ "semilla": 14,
+ "ejemplos_top3": {
+  "se realiza limpieza de husillo con purga": [
+   "screw cleaning",
+   "air in water system",
+   "door's switch"
+  ],
+  "se cambia resistencia de la boquilla, queda calentando": [
+   "nozzle heater",
+   "reset",
+   "operation"
+  ],
+  "se restablece alarma de comunicacion can y queda trabajando": [
+   "can communication",
+   "bus can error",
+   "electrical connector"
+  ],
+  "se cambia manguera de aire del robot por fuga": [
+   "air hose",
+   "y axis hose",
+   "bus can error"
+  ],
+  "se ajusta micro de la puerta de seguridad": [
+   "door's switch",
+   "security door",
+   "pokayoke"
+  ]
+ }
+}

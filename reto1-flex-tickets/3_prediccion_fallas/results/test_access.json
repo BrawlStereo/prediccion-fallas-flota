@@ -1,0 +1,12 @@
+{
+ "evaluado": "2026-12-07T19:17:52",
+ "ultima_reproduccion": "2026-12-07T19:42:37",
+ "decisions_sha256": "66f5cc6a1e554616598d5e7dd4b703091715c061f8d94d689b43715d3d98bc9f",
+ "filas_test": 95484,
+ "equipos": 876,
+ "dias": 109,
+ "periodo": [
+  "2026-05-01",
+  "2026-08-17"
+ ]
+}

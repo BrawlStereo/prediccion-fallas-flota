@@ -1,0 +1,10 @@
+modelo,params,PR-AUC val
+Regresión logística,"{""C"": 0.1}",0.4189885976519525
+Regresión logística,"{""C"": 1.0}",0.41897975151484956
+Regresión logística,"{""C"": 10.0}",0.418977286010753
+Random Forest,"{""leaf"": 20}",0.31191039739699894
+Random Forest,"{""leaf"": 100}",0.40243171338805944
+LightGBM,"{""leaves"": 15, ""child"": 100, ""n_estimators"": 36}",0.3998411624330425
+LightGBM,"{""leaves"": 15, ""child"": 500, ""n_estimators"": 89}",0.4094381835884567
+LightGBM,"{""leaves"": 63, ""child"": 100, ""n_estimators"": 20}",0.3736506224343138
+LightGBM,"{""leaves"": 63, ""child"": 500, ""n_estimators"": 46}",0.40363753815808195

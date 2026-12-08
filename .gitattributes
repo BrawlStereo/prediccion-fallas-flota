@@ -4,4 +4,5 @@
 *.pt binary
 *.parquet binary
 # Guardado byte a byte: su SHA-256 está registrado en test_access.json
-entrega3/results/decisions.json -text
+reto2-prediccion-fallas/entrega3/results/decisions.json -text
+reto1-flex-tickets/3_prediccion_fallas/results/decisions.json -text

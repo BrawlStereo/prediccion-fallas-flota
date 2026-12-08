@@ -1,0 +1,6 @@
+# Datos de Flex: no se versionan (nombres de personas y datos internos de la empresa; ver data/raw/README.md)
+data/raw/*
+!data/raw/README.md
+# Caché, modelos entrenados y predicciones con texto de tickets
+data/interim/
+*.log
