@@ -9,17 +9,20 @@ Repositorio del equipo para los dos retos del curso *Machine Learning y Deep Lea
 
 **Equipo:** Baltazar Servín, Diana Delgado, Braulio Antero.
 
+**Entregables finales** (presentación y reportes en PDF): [`entregables-finales/`](entregables-finales/README.md).
+
 ## Resultados en una línea
 
 - **Reto 1.**
   - *Mapeo Q → AB:* 53.1 % de accuracy y 73.1 % de top-3 accuracy.
-  - *Riesgo de falla:* de los 10 equipos con mayor riesgo cada día, el 75 % falla en la semana siguiente (8 % al azar). Ver el [reporte](reto1-flex-tickets/3_prediccion_fallas/reporte/Reporte_Prediccion_Fallas.pdf).
-- **Reto 2.** La política de alertas evita las 121 fallas del periodo de prueba con 1.5 falsas alarmas por semana. Estima un ahorro anual del 80 % frente a operar hasta la falla. Ver el [reporte final](reto2-prediccion-fallas/entrega3/reporte/reporte_final.pdf).
+  - *Riesgo de falla:* de los 10 equipos con mayor riesgo cada día, el 75 % falla en la semana siguiente (8 % al azar). Ver el [reporte](entregables-finales/Reto1_Flex_Reporte_Final.pdf).
+- **Reto 2.** La política de alertas evita las 121 fallas del periodo de prueba con 1.5 falsas alarmas por semana. Estima un ahorro anual del 80 % frente a operar hasta la falla. Ver el [reporte final](entregables-finales/Reto2_Flota_Reporte_Final.pdf).
 
 ## Estructura
 
 ```
 README.md
+entregables-finales/         Presentación final y reporte final de cada reto (PDF)
 docs/                        Material del curso compartido (guía de EDA con sus figuras)
 reto1-flex-tickets/          Reto 1: README, código (src/), EDA, mapeo Q -> AB y predicción de fallas
 reto2-prediccion-fallas/     Reto 2: README, enunciado, código (src/), entregas 1-3 y reportes

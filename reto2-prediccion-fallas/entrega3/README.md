@@ -1,6 +1,6 @@
 # Entrega 3: modelo avanzado, confiabilidad y política de mantenimiento
 
-Reporte final entregado: [`reporte/reporte_final.pdf`](reporte/reporte_final.pdf). Integra las tres entregas en detalle (13 páginas más anexos).
+Reporte final entregado: [`entregables-finales/Reto2_Flota_Reporte_Final.pdf`](../../entregables-finales/Reto2_Flota_Reporte_Final.pdf). Integra las tres entregas en detalle (13 páginas más anexos).
 Presentación para gerencia: [`presentacion/presentacion_gerencia.pdf`](presentacion/presentacion_gerencia.pdf).
 
 [`reporte/entrega3.pdf`](reporte/entrega3.pdf) es la versión que regenera `reporte/build_report.py` desde `results/` (7 páginas de cuerpo más 2 de anexos), con las mismas cifras.

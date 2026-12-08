@@ -22,7 +22,8 @@ from src.data import clean_tickets, load_tickets
 from src.failures import HORIZON, MAX_GAP, NUMERIC_FEATURES
 
 RES, FIG = PART / "results", PART / "figures"
-OUT = HERE / "Reporte_Prediccion_Fallas.pdf"
+# El reporte final se escribe en la carpeta de entregables de la raíz del repositorio
+OUT = ROOT.parent / "entregables-finales" / "Reto1_Flex_Reporte_Final.pdf"
 
 
 def rd(name, **kw):

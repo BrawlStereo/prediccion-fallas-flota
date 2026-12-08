@@ -12,7 +12,7 @@ Proyecto con el socio formador **Flex** (planta GDL B7). Los datos son los ticke
 |---|---|---|---|
 | 1. Análisis exploratorio | EDA de los dos archivos, propuesta de análisis y preguntas al socio | [`1_eda/`](1_eda/README.md) | [`Analisis_Propuesto.pdf`](1_eda/reporte/Analisis_Propuesto.pdf) |
 | 2. Mapeo Q → AB | Clasificador de texto: de la nota de cierre del técnico (columna Q) a la pieza o tipo de intervención (columna AB) | [`2_mapeo_q_ab/`](2_mapeo_q_ab/README.md) | [`Reporte_Mapeo.pdf`](2_mapeo_q_ab/reporte/Reporte_Mapeo.pdf) |
-| 3. Predicción de fallas | **Solución:** riesgo de falla de cada equipo en los próximos 7 días (el análisis propuesto en la parte 1) | [`3_prediccion_fallas/`](3_prediccion_fallas/README.md) | [`Reporte_Prediccion_Fallas.pdf`](3_prediccion_fallas/reporte/Reporte_Prediccion_Fallas.pdf) |
+| 3. Predicción de fallas | **Solución:** riesgo de falla de cada equipo en los próximos 7 días (el análisis propuesto en la parte 1) | [`3_prediccion_fallas/`](3_prediccion_fallas/README.md) | [`Reto1_Flex_Reporte_Final.pdf`](../entregables-finales/Reto1_Flex_Reporte_Final.pdf) |
 
 Los enunciados de las partes 1 y 2 están en [`docs/Enunciados.md`](docs/Enunciados.md).
 

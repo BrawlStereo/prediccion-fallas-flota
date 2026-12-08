@@ -6,7 +6,7 @@ Proyecto del curso *Machine Learning y Deep Learning*. Es un sistema de alerta t
 
 ## Resultado final (conjunto de prueba, nov–dic 2015)
 
-La política de alertas basada en un codificador Transformer evitaría las **121 fallas** del periodo con **1.5 falsas alarmas por semana** en toda la flota. El costo anual estimado es **2.22 M** frente a 10.87 M de operar hasta la falla (**ahorro de 80 %**) y 8.37 M del reemplazo por calendario. Todas las decisiones se tomaron en validación; prueba se usó una sola vez. Detalle en el [reporte final](entrega3/reporte/reporte_final.pdf) y en la [presentación para gerencia](entrega3/presentacion/presentacion_gerencia.pdf).
+La política de alertas basada en un codificador Transformer evitaría las **121 fallas** del periodo con **1.5 falsas alarmas por semana** en toda la flota. El costo anual estimado es **2.22 M** frente a 10.87 M de operar hasta la falla (**ahorro de 80 %**) y 8.37 M del reemplazo por calendario. Todas las decisiones se tomaron en validación; prueba se usó una sola vez. Detalle en el [reporte final](../entregables-finales/Reto2_Flota_Reporte_Final.pdf) y en la [presentación para gerencia](entrega3/presentacion/presentacion_gerencia.pdf).
 
 ## Entregas
 
@@ -14,7 +14,7 @@ La política de alertas basada en un codificador Transformer evitaría las **121
 |---|---|---|---|
 | 1 | Integración de datos, etiquetado y línea base (1.1–1.5) | [`entrega1/`](entrega1/README.md) | [`entrega1.pdf`](entrega1/reporte/entrega1.pdf) |
 | 2 | Modelos secuenciales de deep learning (2.1–2.4) | [`entrega2/`](entrega2/README.md) | [`entrega2.pdf`](entrega2/reporte/entrega2.pdf) |
-| 3 | Transformer, incertidumbre, calibración, interpretabilidad, política y evaluación final (3.1–3.5) | [`entrega3/`](entrega3/README.md) | [**`reporte_final.pdf`**](entrega3/reporte/reporte_final.pdf) (reporte final, integra las tres entregas) · [`presentacion_gerencia.pdf`](entrega3/presentacion/presentacion_gerencia.pdf) |
+| 3 | Transformer, incertidumbre, calibración, interpretabilidad, política y evaluación final (3.1–3.5) | [`entrega3/`](entrega3/README.md) | [**`Reto2_Flota_Reporte_Final.pdf`**](../entregables-finales/Reto2_Flota_Reporte_Final.pdf) (reporte final, integra las tres entregas) · [`presentacion_gerencia.pdf`](entrega3/presentacion/presentacion_gerencia.pdf) |
 
 ## Reproducir
 
@@ -32,7 +32,7 @@ python reproduce.py --retrain    # además reentrena los modelos de la Entrega 3
 python reproduce.py --all        # además re-ejecuta las Entregas 1 y 2 completas                               (horas)
 ```
 
-- `reproduce.py` regenera `entrega3/results/`, `entrega3/figures/` y `entrega3/reporte/entrega3.pdf` (la versión del reporte que produce `build_report.py`). `reporte_final.pdf` es la versión entregada, que integra las tres entregas con todo detalle a partir de los mismos resultados.
+- `reproduce.py` regenera `entrega3/results/`, `entrega3/figures/` y `entrega3/reporte/entrega3.pdf` (la versión del reporte que produce `build_report.py`). `../entregables-finales/Reto2_Flota_Reporte_Final.pdf` es la versión entregada, que integra las tres entregas con todo detalle a partir de los mismos resultados.
 - `requirements-lock.txt` fija las versiones exactas con que se generaron los resultados.
 - Las semillas están fijas: 42 en la línea base y 14–18 en deep learning.
 - El cómputo en GPU no es bit a bit determinista: si se reentrena, las métricas pueden variar en la tercera cifra decimal.

@@ -1,6 +1,6 @@
 # Parte 3 · Predicción de fallas por equipo (solución)
 
-Implementa el análisis propuesto en la parte 1. Al cierre de cada día, estima para cada equipo la probabilidad de que tenga al menos un ticket de mantenimiento correctivo en los próximos 7 días. Reporte: [`reporte/Reporte_Prediccion_Fallas.pdf`](reporte/Reporte_Prediccion_Fallas.pdf).
+Implementa el análisis propuesto en la parte 1. Al cierre de cada día, estima para cada equipo la probabilidad de que tenga al menos un ticket de mantenimiento correctivo en los próximos 7 días. Reporte final: [`entregables-finales/Reto1_Flex_Reporte_Final.pdf`](../../entregables-finales/Reto1_Flex_Reporte_Final.pdf) (lo genera `reporte/build_report.py`).
 
 | Archivo | Contenido |
 |---|---|
